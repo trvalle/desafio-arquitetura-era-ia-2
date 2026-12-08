@@ -1,0 +1,31 @@
+# INC-06 — Diagnóstico e correção
+
+## Reprodução na aplicação recebida
+
+Commit original: `465b4efc19c37871ea71ff9b55c522fb255d4180`.
+Execute na raiz de um checkout da baseline (ambiente descartável; o comando remove somente os volumes deste compose):
+
+```sh
+docker compose down -v
+cp .env.example .env
+docker compose up -d --build --wait
+python evals/reproduce.py
+```
+
+O script versionado contém as requisições exatas, tokens, corpos e ordem. A chave `INC-06` em [initial-diagnosis.json](../evidence/initial-diagnosis.json) registra a observação, antes de qualquer alteração em app/.
+O diagnóstico altera documentos intencionalmente; descarte o ambiente antes de executar a suíte.
+
+## Observado
+
+Em production, 10 traces retornados; uma ocorrência de CPF e uma de salário; a pergunta pessoal estava visível.
+
+## Causa no código recebido
+
+Arquivo `app/assistant/main.py` (consulte a tag v1-baseline para o trecho original):
+
+span.set_attribute(app.question), app.prompt e app.answer são executados incondicionalmente; employee_block inclui CPF e salário; exportação direta ao Jaeger.
+
+## Decisão e prova
+
+ADR planejado: [decisão](../adr/0005-telemetry.md). Itens da suíte: `inc06-privacy-production`. Execute `python evals/run.py --only INC-06` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+A baseline é evidência de falha; não representa aprovação da correção.

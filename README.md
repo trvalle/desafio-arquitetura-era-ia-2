@@ -521,3 +521,7 @@ Redigir na aplicação e redigir no Collector protegem coisas diferentes. A apli
 Alguns detalhes de infraestrutura que não têm a ver com o que o desafio quer ensinar, mas costumam custar tempo. No `compose.yaml` base, `APP_ENV: production` está fixo em `environment:`, que tem precedência sobre o `env_file`: mudar o `.env` não troca o ambiente. Na configuração do Collector, `${...}` é expansão de variável de ambiente: uma referência a grupo de captura numa regex se escreve `$${1}`. As strings OTTL usam aspas duplas (envolva a instrução inteira em aspas simples no YAML), e cada `\` da regex vai dobrado. E, se o Collector cair na subida por erro de configuração, o `--wait` termina com erro e a mensagem `container ... exited (1)`: o motivo está em `docker compose logs otel-collector`.
 
 Uma boa entrega é enxuta: cada peça existe por causa de um incidente ou de um requisito, e cada decisão tem nome, nível, motivo e prova.
+
+## Execução da suíte de baseline
+
+Após subir um ambiente limpo conforme acima, execute `python evals/run.py`. O relatório JSON fica em `evals/reports/`. Para comparação pareada execute `python evals/gate.py`. Python 3.11+ no host, sem dependências adicionais. A baseline histórica está em `evals/baselines/v1-baseline.json`; não a regenere. Nesta tag, as falhas dos incidentes são esperadas. Diagnósticos em `docs/incidents/` e reprodução em `python evals/reproduce.py`.
