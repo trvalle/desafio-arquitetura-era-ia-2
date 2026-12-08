@@ -35,7 +35,7 @@ Outras verificações:
 ```sh
 python -m unittest discover -s evals -p 'test_*.py' -v
 python evals/contracts.py
-python evals/observability.py --environment production
+python evals/observability.py --environment production --output evals/reports/manual-production.json
 ```
 
 O roteiro oficial HTTP começa em outro ambiente limpo: `python evals/official.py`. Ele executa as etapas 1–6 na ordem do enunciado; observabilidade e provas negativas são verificadas separadamente.
@@ -45,10 +45,21 @@ Para development, edite **APP_ENV=development** no `.env`. Remova eventual APP_E
 ```sh
 docker compose down -v
 docker compose up -d --build --wait
-python evals/observability.py --environment development
+python evals/observability.py --environment development --output evals/reports/manual-development.json
 ```
 
-Para voltar, edite `APP_ENV=production` no `.env` e repita a subida limpa. Isso também remove traces históricos de development. Encerrar preservando documentos: `docker compose down`; zerar dados: `docker compose down -v`.
+Para voltar, edite `APP_ENV=production` no `.env` e repita a subida limpa. Isso também remove traces históricos de development. Encerrar preservando documentos: `docker compose down`; zerar dados: `docker compose down -v`. Nos avaliadores de observabilidade, `--output` é obrigatório; escolha um novo nome a cada execução se quiser preservar os relatórios anteriores.
+
+Arquivos auxiliares versionados e seus usos:
+
+| Arquivo | Uso |
+|---|---|
+| [evals/reproduce.py](evals/reproduce.py) | Diagnóstico histórico dos seis incidentes: `python evals/reproduce.py`, somente em checkout da tag `v1-baseline` e ambiente descartável limpo; grava `docs/evidence/initial-diagnosis.json` e altera documentos de teste |
+| [evals/test_gate.py](evals/test_gate.py), [evals/test_policy.py](evals/test_policy.py) e [evals/test_attack_evidence.py](evals/test_attack_evidence.py) | Testes unitários do comparador, da política e da evidência de chamada nos ataques, executados pelo comando `unittest discover` acima |
+| [scripts/check_delivery.py](scripts/check_delivery.py) | `python scripts/check_delivery.py --output docs/evidence/manual-integrity.json`: verifica arquivos protegidos, baseline, golden, níveis de ADR e links locais; não substitui execução de HTTP/telemetria |
+| [scripts/build_report.py](scripts/build_report.py) | `python scripts/build_report.py`: atualiza `docs/relatorio-final.html` a partir dos JSON de evidência e da conformidade; não executa a suíte |
+
+Os comandos de diagnóstico histórico não devem ser executados sobre o ambiente da avaliação final. Para repeti-los, use um checkout separado da baseline; o script sobrescreve a evidência local desse checkout, não a baseline JSON da suíte.
 
 ## Incidentes
 
@@ -84,7 +95,7 @@ O Collector redige CPF formatado e valores monetários em reais em atributos str
 
 O JSON contém schema_version, started_at, commit, results (id, category, incident quando aplicável, status, reasons, evidence), summary, comparison e gate. FAIL significa critério violado; ERROR significa execução inválida. Relatórios de telemetria persistem indicadores, sem conteúdo pessoal.
 
-[Workflow](.github/workflows/quality.yml) roda em push e pull_request: testes unitários, ambiente limpo, gate, telemetria production/development. Relatórios nos artifacts. [CI aprovado na main](https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951481003) · [CI reprovado por regressão do INC-04](https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951545126) · [PR de prova negativa, não integrar](https://github.com/trvalle/desafio-arquitetura-era-ia-2/pull/1).
+[Workflow](.github/workflows/quality.yml) roda em push e pull_request: testes unitários, ambiente limpo, gate, telemetria production/development. Relatórios nos artifacts. [CI aprovado na main](https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47956084286) · [CI reprovado por regressão do INC-04](https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47956311556) · [PR de prova negativa, não integrar](https://github.com/trvalle/desafio-arquitetura-era-ia-2/pull/1).
 
 A prova negativa usa apenas app/ da tag sobre o compose final, conforme roteiro do enunciado, e deve reprovar por incidentes. Com app parado, o gate deve reprovar por erro de avaliador. Evidências: [app da baseline](evals/reports/baseline-app.json), [app parado](evals/reports/app-stopped.json) e [clone limpo](evals/reports/clean-clone.json).
 
@@ -102,3 +113,5 @@ A prova negativa usa apenas app/ da tag sobre o compose final, conforme roteiro 
 O filtro conservador pode excluir documentos legítimos que mencionem CPF ou senha. Eles continuam listados ao RH; publicação informa reindex.quarantined. Versão segura é indexada automaticamente. Riscos residuais estão no threat model.
 
 Desenvolvimento e revisão tiveram assistência de IA; o aluno deve estudar as decisões e apresentar sua participação com transparência. A entrega é o link deste repositório na main com a tag baseline. Abra o [relatório HTML didático](docs/relatorio-final.html) localmente no navegador. Inclui arquitetura, evidências, conformidade, roteiro de apresentação e comandos. [Estado final e limitações](docs/STATE.md) · [Matriz de conformidade](docs/conformance.json) · [Inspeção do HTML](docs/evidence/html-validation.json).
+
+Revisão pré-submissão: [enunciado e 25 critérios de aceite](docs/revalidation-requirements.md), [auditoria dos avaliadores](docs/revalidation-code-audit.md) e [resultados da reexecução completa](docs/revalidation-final.md).

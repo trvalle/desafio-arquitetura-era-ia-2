@@ -23,5 +23,15 @@
     "complementary_display": "11/11",
     "console_errors": [],
     "desktop_screenshot": "Inspecionada após regeneração final"
+  },
+  "revalidation_review": {
+    "reference": "54f4798",
+    "browser": "Chrome via CUA e HTTP estático local",
+    "desktop_screenshot": "PASS",
+    "current_reference_in_dom": true,
+    "telemetry_counts_in_dom": "95 PASS em cada ambiente",
+    "search_A47": "1 de 58 requisitos visíveis",
+    "console_errors": [],
+    "limits": "Mantidas as limitações já declaradas de impressão/file://"
   }
 }

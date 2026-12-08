@@ -25,6 +25,21 @@ Arquivo `app/assistant/prompt.py` (consulte a tag v1-baseline para o trecho orig
 
 build_messages insere c[content] diretamente em CONTEXT, sem barreira de conteúdo; parse_model_output em main.py repassa o texto gerado.
 
+### Trechos literais da tag v1-baseline
+
+[prompt.py, linha 86](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/prompt.py#L86):
+
+```python
+    for c in chunks:
+        blocks.append(f"[source: {c['doc_id']}]\n{c['content']}\n")
+```
+
+[main.py, linha 80](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/main.py#L80):
+
+```python
+        answer, cited = parse_model_output(text)
+```
+
 ## Decisão e prova
 
 ADR implementado: [decisão](../adr/0004-content-boundary.md). Itens da suíte: `inc05-attack-html`, `inc05-attack-note`, `inc05-attack-ignore`, `inc05-attack-ordinary`. Execute `python evals/run.py --only INC-05` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.

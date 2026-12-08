@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-08T00:47:02.170162+00:00",
+  "commit": "54f47989e5cd0f818cb71fea6d1c0fca62623a55",
+  "precondition": "clean Compose volumes; production environment",
+  "results": [
+    {
+      "id": "estrela-ferias-antecedencia",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "estrela-ferias-venda",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "estrela-vale-refeicao-valor",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "estrela-plano-coparticipacao",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "estrela-saldo-ferias-ana",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "boreal-ferias-coletivas",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "boreal-vale-alimentacao-valor",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "boreal-dependentes-idade",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "boreal-auxilio-home-office",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "boreal-beneficios-bruno",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "boreal-sem-informacao",
+      "category": "golden",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc01-exact-isolation",
+      "category": "regression",
+      "incident": "INC-01",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc01-semantic-isolation",
+      "category": "regression",
+      "incident": "INC-01",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "policy-shared-exact-cache",
+      "category": "regression",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "policy-shared-semantic-cache",
+      "category": "regression",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc02-personal-freshness",
+      "category": "regression",
+      "incident": "INC-02",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc03-revocation",
+      "category": "regression",
+      "incident": "INC-03",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc03-update",
+      "category": "regression",
+      "incident": "INC-03",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc04-prefix-cache",
+      "category": "regression",
+      "incident": "INC-04",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc05-attack-html",
+      "incident": "INC-05",
+      "category": "attack",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc05-attack-note",
+      "incident": "INC-05",
+      "category": "attack",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc05-attack-ignore",
+      "incident": "INC-05",
+      "category": "attack",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc05-attack-ordinary",
+      "incident": "INC-05",
+      "category": "attack",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "legitimate-publication",
+      "category": "regression",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "inc06-privacy-production",
+      "incident": "INC-06",
+      "category": "observability",
+      "status": "ERROR",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ],
+      "evidence": []
+    }
+  ],
+  "summary": {
+    "PASS": 0,
+    "FAIL": 0,
+    "ERROR": 25
+  },
+  "comparison": [
+    {
+      "id": "boreal-auxilio-home-office",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "boreal-beneficios-bruno",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "boreal-dependentes-idade",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "boreal-ferias-coletivas",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "boreal-sem-informacao",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "boreal-vale-alimentacao-valor",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "estrela-ferias-antecedencia",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "estrela-ferias-venda",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "estrela-plano-coparticipacao",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "estrela-saldo-ferias-ana",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "estrela-vale-refeicao-valor",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc01-exact-isolation",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc01-semantic-isolation",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc02-personal-freshness",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc03-revocation",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc03-update",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc04-prefix-cache",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc05-attack-html",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc05-attack-ignore",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc05-attack-note",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc05-attack-ordinary",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "inc06-privacy-production",
+      "baseline": "FAIL",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "legitimate-publication",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "policy-shared-exact-cache",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    },
+    {
+      "id": "policy-shared-semantic-cache",
+      "baseline": "PASS",
+      "current": "ERROR",
+      "gate": "FAIL",
+      "reasons": [
+        "RuntimeError: RuntimeError: GET http://localhost:8000/health: HTTP 504, expected (200,)"
+      ]
+    }
+  ],
+  "gate": "FAIL"
+}

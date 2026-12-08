@@ -1,0 +1,31 @@
+{
+  "runs": [
+    {
+      "id": 47956084286,
+      "head_sha": "54f47989e5cd0f818cb71fea6d1c0fca62623a55",
+      "head_branch": "main",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47956084286"
+    },
+    {
+      "id": 47956311556,
+      "head_sha": "25b46ac58cf6191a468218b469c8254621bfbe0f",
+      "head_branch": "proof/regression-prefix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47956311556"
+    },
+    {
+      "id": 47956303398,
+      "head_sha": "25b46ac58cf6191a468218b469c8254621bfbe0f",
+      "head_branch": "proof/regression-prefix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47956303398"
+    }
+  ]
+}

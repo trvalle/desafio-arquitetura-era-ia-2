@@ -25,6 +25,16 @@ Arquivo `app/assistant/prompt.py` (consulte a tag v1-baseline para o trecho orig
 
 system_prompt retorna Data e hora atual antes de MANUAL. Cada timestamp interrompe o prefixo compartilhado antes de 1.024 tokens.
 
+### Trechos literais da tag v1-baseline
+
+[prompt.py, linha 66](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/prompt.py#L66):
+
+```python
+def system_prompt() -> str:
+    now = datetime.now(BRT).isoformat()
+    return f"Data e hora atual: {now}\n\n{MANUAL}"
+```
+
 ## Decisão e prova
 
 ADR implementado: [decisão](../adr/0003-prompt-prefix.md). Itens da suíte: `inc04-prefix-cache`. Execute `python evals/run.py --only INC-04` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.

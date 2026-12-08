@@ -44,3 +44,7 @@ Não há nota prometida, medição de cobertura de linhas, benchmark de produç�
 ## Submissão
 
 Entregar somente o link público do fork na main com v1-baseline preservada. Não enviar a branch negativa. Abrir [relatorio-final.html](relatorio-final.html) para estudar arquitetura, decisões, resultados e roteiro oral. A participação de IA está declarada; revisar o conteúdo antes de apresentar. Nenhum envio ao professor foi realizado.
+
+## Revalidação solicitada pelo aluno
+
+O estado mais recente está em [revalidation-final.md](revalidation-final.md). Referência de avaliadores 54f4798: 16 unitários, 25 avaliações, roteiro11, contratos13 e 95 verificações por ambiente aprovados. Repetidas as provas negativas e CI/PR atualizado. Contagens anteriores acima são históricas, preservadas para rastreabilidade. Não há pendência funcional conhecida para o enunciado.

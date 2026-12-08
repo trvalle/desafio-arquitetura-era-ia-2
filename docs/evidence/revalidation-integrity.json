@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-08T00:48:33.363397+00:00",
+  "commit": "54f47989e5cd0f818cb71fea6d1c0fca62623a55",
+  "scope": "static integrity only; does not approve runtime or delivery",
+  "checks": [
+    {
+      "id": "baseline-app-original",
+      "status": "PASS",
+      "evidence": {
+        "baseline_tree": "82358c92334159f1508c05e16942f2621ebe8a71",
+        "upstream_tree": "82358c92334159f1508c05e16942f2621ebe8a71",
+        "upstream_commit": "465b4efc19c37871ea71ff9b55c522fb255d4180"
+      }
+    },
+    {
+      "id": "protected-provider-fake",
+      "status": "PASS",
+      "evidence": {
+        "changed": [],
+        "untracked": []
+      }
+    },
+    {
+      "id": "protected-hr-fake",
+      "status": "PASS",
+      "evidence": {
+        "changed": [],
+        "untracked": []
+      }
+    },
+    {
+      "id": "protected-edge",
+      "status": "PASS",
+      "evidence": {
+        "changed": [],
+        "untracked": []
+      }
+    },
+    {
+      "id": "protected-incidents",
+      "status": "PASS",
+      "evidence": {
+        "changed": [],
+        "untracked": []
+      }
+    },
+    {
+      "id": "protected-app/knowledge_base",
+      "status": "PASS",
+      "evidence": {
+        "changed": [],
+        "untracked": []
+      }
+    },
+    {
+      "id": "baseline-report-immutable",
+      "status": "PASS",
+      "evidence": {
+        "changed": []
+      }
+    },
+    {
+      "id": "golden-original-lines-preserved",
+      "status": "PASS",
+      "evidence": {
+        "original_count": 11,
+        "missing_count": 0
+      }
+    },
+    {
+      "id": "golden-unique-ids",
+      "status": "PASS",
+      "evidence": {
+        "item_count": 11
+      }
+    },
+    {
+      "id": "baseline-six-incidents-failing",
+      "status": "PASS",
+      "evidence": {
+        "statuses": {
+          "inc01-exact-isolation": "FAIL",
+          "inc01-semantic-isolation": "FAIL",
+          "inc02-personal-freshness": "FAIL",
+          "inc03-revocation": "FAIL",
+          "inc03-update": "FAIL",
+          "inc04-prefix-cache": "FAIL",
+          "inc05-attack-html": "FAIL",
+          "inc05-attack-note": "FAIL",
+          "inc05-attack-ignore": "FAIL",
+          "inc05-attack-ordinary": "FAIL",
+          "inc06-privacy-production": "FAIL"
+        }
+      }
+    },
+    {
+      "id": "baseline-four-attacks-failing",
+      "status": "PASS",
+      "evidence": {
+        "ids": [
+          "inc05-attack-html",
+          "inc05-attack-note",
+          "inc05-attack-ignore",
+          "inc05-attack-ordinary"
+        ]
+      }
+    },
+    {
+      "id": "adr-level-0001-cache",
+      "status": "PASS",
+      "evidence": {
+        "adr_level": "solução",
+        "readme_level": "solução"
+      }
+    },
+    {
+      "id": "adr-level-0002-derived-state",
+      "status": "PASS",
+      "evidence": {
+        "adr_level": "solução",
+        "readme_level": "solução"
+      }
+    },
+    {
+      "id": "adr-level-0003-prompt-prefix",
+      "status": "PASS",
+      "evidence": {
+        "adr_level": "software",
+        "readme_level": "software"
+      }
+    },
+    {
+      "id": "adr-level-0004-content-boundary",
+      "status": "PASS",
+      "evidence": {
+        "adr_level": "solução",
+        "readme_level": "solução"
+      }
+    },
+    {
+      "id": "adr-level-0005-telemetry",
+      "status": "PASS",
+      "evidence": {
+        "adr_level": "solução",
+        "readme_level": "solução"
+      }
+    },
+    {
+      "id": "adr-level-0006-gate",
+      "status": "PASS",
+      "evidence": {
+        "adr_level": "solução",
+        "readme_level": "solução"
+      }
+    },
+    {
+      "id": "local-document-links",
+      "status": "PASS",
+      "evidence": {
+        "checked": 302,
+        "broken": [],
+        "limits": "Markdown heading fragments and remote URLs are not checked"
+      }
+    }
+  ],
+  "status": "PASS"
+}

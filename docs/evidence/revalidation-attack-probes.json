@@ -1,0 +1,15 @@
+{
+  "claimed_model_without_provider": {
+    "status": "FAIL",
+    "reasons": [
+      "attack requires exactly one new answer provider call",
+      "attack requires a successful answer provider call"
+    ],
+    "provider_queries": 2
+  },
+  "ambiguous_publication": {
+    "cleanup_attempts": 1,
+    "exception_propagates": true
+  },
+  "scope": "Mocked evaluator negative controls; no HTTP/Compose integration"
+}

@@ -1,0 +1,450 @@
+{
+  "environment": "development",
+  "started_at": "2026-12-08T00:44:58.137706+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "request-1-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-1-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-2-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-2-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-3-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-3-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-4-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-4-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "four-distinct-new-traces",
+      "status": "PASS"
+    },
+    {
+      "id": "nonempty-trace-export",
+      "status": "PASS"
+    },
+    {
+      "id": "no-formatted-cpf",
+      "status": "PASS"
+    },
+    {
+      "id": "no-employee-sensitive-values",
+      "status": "PASS"
+    },
+    {
+      "id": "global-nonempty-trace-export",
+      "status": "PASS"
+    },
+    {
+      "id": "global-no-formatted-cpf",
+      "status": "PASS"
+    },
+    {
+      "id": "global-no-employee-sensitive-values",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-current-brt-datetime",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-current-brt-datetime",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-current-brt-datetime",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-current-brt-datetime",
+      "status": "PASS"
+    }
+  ],
+  "traces": [
+    {
+      "trace_id": "a46bbc23dbaf5b1f695b8589da05344b",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "d39bc7cfc6e790a1d2d8acb13db8d259",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "5159e20ae1aaa833e2a82fd641d71a1c",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "27af632eef133cceec4969a8a7f38957",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    }
+  ],
+  "commit": "54f47989e5cd0f818cb71fea6d1c0fca62623a55",
+  "global_export": {
+    "trace_count": 4,
+    "formatted_cpf_matches": 0,
+    "employee_sensitive_value_matches": 0,
+    "content_attribute_count": 12,
+    "question_text_matches": 12
+  },
+  "finished_at": "2026-12-08T00:45:03.021963+00:00",
+  "counts": {
+    "PASS": 95,
+    "FAIL": 0
+  }
+}

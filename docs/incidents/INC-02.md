@@ -25,6 +25,31 @@ Arquivo `app/assistant/main.py` (consulte a tag v1-baseline para o trecho origin
 
 get_exact(question) e get_semantic(embedding) precedem hr.is_personal(question); put_exact e put_semantic gravam todas as respostas.
 
+### Trechos literais da tag v1-baseline
+
+[main.py, linha 61](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/main.py#L61):
+
+```python
+        cached = cache.get_exact(question)
+        if cached is not None:
+            span.set_attribute("app.origin", "exact_cache")
+            return {**cached, "origin": "exact_cache"}
+```
+
+[main.py, linha 75](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/main.py#L75):
+
+```python
+        if x_employee_id and hr.is_personal(question):
+            employee = hr.get_employee(tenant_id, x_employee_id)
+```
+
+[main.py, linha 87](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/main.py#L87):
+
+```python
+        cache.put_exact(question, response)
+        cache.put_semantic(question, embedding, response)
+```
+
 ## Decisão e prova
 
 ADR implementado: [decisão](../adr/0001-cache.md). Itens da suíte: `inc02-personal-freshness`. Execute `python evals/run.py --only INC-02` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.

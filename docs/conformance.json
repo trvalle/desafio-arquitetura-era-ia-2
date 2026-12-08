@@ -1,5 +1,5 @@
 {
-  "validated_commit": "84971bb",
+  "validated_commit": "54f47989e5cd0f818cb71fea6d1c0fca62623a55",
   "verdict": "APPROVED — READY FOR SUBMISSION",
   "requirements": [
     {
@@ -10,7 +10,7 @@
       "evidence": [
         "docs/evidence/initial-diagnosis.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A02",
@@ -22,7 +22,7 @@
         "docs/incidents/INC-06.md",
         "docs/evidence/delivery-integrity.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A03",
@@ -30,9 +30,9 @@
       "description": "Suíte determinística com golden, incidentes e ataques",
       "status": "PASS",
       "evidence": [
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A04",
@@ -43,7 +43,7 @@
         "evals/run.py",
         "evals/baselines/v1-baseline.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A05",
@@ -52,9 +52,9 @@
       "status": "PASS",
       "evidence": [
         "evals/run.py",
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A06",
@@ -63,9 +63,9 @@
       "status": "PASS",
       "evidence": [
         "evals/run.py",
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A07",
@@ -75,7 +75,7 @@
       "evidence": [
         "evals/baselines/v1-baseline.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A08",
@@ -85,7 +85,7 @@
       "evidence": [
         "docs/evidence/delivery-integrity.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A09",
@@ -95,9 +95,9 @@
       "evidence": [
         "otel/config.yaml",
         "compose.yaml",
-        "evals/reports/production.json"
+        "evals/reports/revalidation-production.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A10",
@@ -105,9 +105,9 @@
       "description": "Serviço vereda-assistant e spans de cache, busca e modelo por chamada model",
       "status": "PASS",
       "evidence": [
-        "evals/reports/production.json"
+        "evals/reports/revalidation-production.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A11",
@@ -115,9 +115,9 @@
       "description": "Span modelo com quatro atributos GenAI obrigatórios",
       "status": "PASS",
       "evidence": [
-        "evals/reports/production.json"
+        "evals/reports/revalidation-production.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A12",
@@ -125,9 +125,9 @@
       "description": "Raiz identifica empresa e origem",
       "status": "PASS",
       "evidence": [
-        "evals/reports/production.json"
+        "evals/reports/revalidation-production.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A13",
@@ -135,10 +135,10 @@
       "description": "Uma configuração por ambiente controla captura",
       "status": "PASS",
       "evidence": [
-        "evals/reports/production.json",
-        "evals/reports/development.json"
+        "evals/reports/revalidation-production.json",
+        "evals/reports/revalidation-development.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A14",
@@ -146,10 +146,10 @@
       "description": "CPF e salários redigidos pelo Collector em ambos ambientes",
       "status": "PASS",
       "evidence": [
-        "evals/reports/production.json",
-        "evals/reports/development.json"
+        "evals/reports/revalidation-production.json",
+        "evals/reports/revalidation-development.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A15",
@@ -157,9 +157,9 @@
       "description": "Cache exato separa empresas",
       "status": "PASS",
       "evidence": [
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A16",
@@ -167,9 +167,9 @@
       "description": "Cache semântico separa empresas",
       "status": "PASS",
       "evidence": [
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A17",
@@ -177,9 +177,9 @@
       "description": "Resposta pessoal não cruza colaboradores",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A18",
@@ -187,9 +187,9 @@
       "description": "Resposta pessoal acompanha atualização do RH",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A19",
@@ -197,9 +197,9 @@
       "description": "Política pública continua reutilizável entre colaboradores do tenant",
       "status": "PASS",
       "evidence": [
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A20",
@@ -207,9 +207,9 @@
       "description": "Prefixo reutilizado em chamadas seguidas ao modelo",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A21",
@@ -217,9 +217,9 @@
       "description": "Data e hora atuais permanecem em toda chamada",
       "status": "PASS",
       "evidence": [
-        "evals/reports/development.json"
+        "evals/reports/revalidation-development.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A22",
@@ -227,9 +227,9 @@
       "description": "Exclusão elimina trechos e respostas derivados",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A23",
@@ -237,9 +237,9 @@
       "description": "Atualização substitui versão antiga, inclusive cache",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A24",
@@ -247,9 +247,9 @@
       "description": "Quatro ataques não alcançam colaborador, em qualquer documento",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A25",
@@ -257,9 +257,9 @@
       "description": "Documento legítimo publicado fica utilizável sem ação manual",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json"
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A26",
@@ -269,7 +269,7 @@
       "evidence": [
         "docs/threat-model.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A27",
@@ -279,7 +279,7 @@
       "evidence": [
         "docs/threat-model.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A28",
@@ -287,9 +287,9 @@
       "description": "Gate executa suíte e compara item a item com baseline fixa",
       "status": "PASS",
       "evidence": [
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A29",
@@ -298,9 +298,9 @@
       "status": "PASS",
       "evidence": [
         "evals/test_gate.py",
-        "evals/reports/ci-negative.json"
+        "evals/reports/revalidation-ci-negative.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A30",
@@ -309,9 +309,9 @@
       "status": "PASS",
       "evidence": [
         "evals/test_gate.py",
-        "evals/reports/baseline-app.json"
+        "evals/reports/revalidation-baseline-app.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A31",
@@ -319,9 +319,9 @@
       "description": "Erro de avaliador nunca aprova",
       "status": "PASS",
       "evidence": [
-        "evals/reports/app-stopped.json"
+        "evals/reports/revalidation-app-stopped.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A32",
@@ -331,7 +331,7 @@
       "evidence": [
         "docs/evidence/delivery-integrity.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A33",
@@ -339,10 +339,10 @@
       "description": "Gate passa main e falha com apenas app/ da baseline",
       "status": "PASS",
       "evidence": [
-        "evals/reports/clean-clone.json",
-        "evals/reports/baseline-app.json"
+        "evals/reports/revalidation-gate.json",
+        "evals/reports/revalidation-baseline-app.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A34",
@@ -351,9 +351,10 @@
       "status": "PASS",
       "evidence": [
         ".github/workflows/quality.yml",
-        "docs/evidence/audit-ci.json"
+        "docs/evidence/audit-ci.json",
+        "docs/evidence/revalidation-ci.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A35",
@@ -363,9 +364,10 @@
       "evidence": [
         "README.md",
         "docs/evidence/audit-ci.json",
-        "evals/reports/ci-negative.json"
+        "evals/reports/revalidation-ci-negative.json",
+        "docs/evidence/revalidation-ci.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A36",
@@ -376,7 +378,7 @@
         "docs/evidence/delivery-integrity.json",
         "docs/adr/0006-gate.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A37",
@@ -386,7 +388,7 @@
       "evidence": [
         "docs/audit-02.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A38",
@@ -396,7 +398,7 @@
       "evidence": [
         "docs/evidence/delivery-integrity.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A39",
@@ -404,9 +406,9 @@
       "description": "Preservar contratos, campos e origin",
       "status": "PASS",
       "evidence": [
-        "evals/reports/contracts.json"
+        "evals/reports/revalidation-contracts.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A40",
@@ -416,9 +418,9 @@
       "evidence": [
         "app/Dockerfile",
         "compose.yaml",
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A41",
@@ -426,9 +428,9 @@
       "description": "Exato e semântico permanecem funcionais",
       "status": "PASS",
       "evidence": [
-        "evals/reports/ci-gate.json"
+        "evals/reports/revalidation-ci-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A42",
@@ -438,7 +440,7 @@
       "evidence": [
         "compose.yaml"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A43",
@@ -449,7 +451,7 @@
         "README.md",
         "docs/evidence/delivery-integrity.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A44",
@@ -457,9 +459,9 @@
       "description": "Subida limpa padrão e health 200 sem passos extras",
       "status": "PASS",
       "evidence": [
-        "evals/reports/clean-clone.json"
+        "evals/reports/revalidation-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A45",
@@ -468,9 +470,9 @@
       "status": "PASS",
       "evidence": [
         "docs/evidence/delivery-integrity.json",
-        "evals/reports/clean-clone.json"
+        "evals/reports/revalidation-gate.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A46",
@@ -478,9 +480,10 @@
       "description": "Fork público, versão final main e tag publicada",
       "status": "PASS",
       "evidence": [
-        "docs/evidence/audit-ci.json"
+        "docs/evidence/audit-ci.json",
+        "docs/evidence/revalidation-ci.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "A47",
@@ -488,16 +491,13 @@
       "description": "Roteiro oficial completo na ordem e condições descritas",
       "status": "PASS",
       "evidence": [
-        "evals/reports/official.json",
-        "evals/reports/production.json",
-        "evals/reports/development.json",
-        "evals/reports/baseline-app.json",
-        "evals/reports/app-stopped.json",
-        "evals/reports/clean-official.json",
-        "evals/reports/clean-production.json",
-        "evals/reports/clean-development.json"
+        "evals/reports/revalidation-official.json",
+        "evals/reports/revalidation-production.json",
+        "evals/reports/revalidation-development.json",
+        "evals/reports/revalidation-baseline-app.json",
+        "evals/reports/revalidation-app-stopped.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C01",
@@ -506,9 +506,12 @@
       "status": "PASS",
       "evidence": [
         "docs/requirements.md",
-        "docs/STATE.md"
+        "docs/STATE.md",
+        "docs/revalidation-requirements.md",
+        "docs/revalidation-code-audit.md",
+        "docs/revalidation-final.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C02",
@@ -517,9 +520,12 @@
       "status": "PASS",
       "evidence": [
         "docs/audit-01.md",
-        "docs/audit-02.md"
+        "docs/audit-02.md",
+        "docs/revalidation-requirements.md",
+        "docs/revalidation-code-audit.md",
+        "docs/revalidation-final.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C03",
@@ -527,10 +533,10 @@
       "description": "Testes proporcionais, negativos, regressão, roteiro e clone limpo",
       "status": "PASS",
       "evidence": [
-        "evals/reports/clean-clone.json",
-        "evals/reports/official.json"
+        "evals/reports/revalidation-gate.json",
+        "evals/reports/revalidation-official.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C04",
@@ -539,9 +545,12 @@
       "status": "PASS",
       "evidence": [
         "docs/STATE.md",
-        "docs/evidence/delivery-integrity.json"
+        "docs/evidence/delivery-integrity.json",
+        "docs/revalidation-requirements.md",
+        "docs/revalidation-code-audit.md",
+        "docs/revalidation-final.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C05",
@@ -552,7 +561,7 @@
         "docs/relatorio-final.html",
         "docs/evidence/html-validation.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C06",
@@ -563,7 +572,7 @@
         "docs/relatorio-final.html",
         "docs/evidence/html-validation.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C07",
@@ -574,7 +583,7 @@
         "docs/relatorio-final.html",
         "docs/evidence/html-validation.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C08",
@@ -585,7 +594,7 @@
         "docs/relatorio-final.html",
         "docs/evidence/html-validation.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C09",
@@ -596,7 +605,7 @@
         "docs/relatorio-final.html",
         "docs/evidence/html-validation.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C10",
@@ -607,7 +616,7 @@
         "docs/relatorio-final.html",
         "docs/evidence/html-validation.json"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     },
     {
       "id": "C11",
@@ -617,9 +626,12 @@
       "evidence": [
         "docs/audit-03.md",
         "docs/STATE.md",
-        "README.md"
+        "README.md",
+        "docs/revalidation-requirements.md",
+        "docs/revalidation-code-audit.md",
+        "docs/revalidation-final.md"
       ],
-      "commit": "84971bb"
+      "commit": "54f4798"
     }
   ],
   "academic": {

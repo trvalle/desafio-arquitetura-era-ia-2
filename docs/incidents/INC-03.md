@@ -25,6 +25,21 @@ Arquivo `app/assistant/knowledge.py` (consulte a tag v1-baseline para o trecho o
 
 reindex itera apenas documents existentes; não elimina chunks de documentos removidos. As rotas de publicação e remoção não invalidam answer_cache/semantic_cache.
 
+### Trechos literais da tag v1-baseline
+
+[knowledge.py, linha 87](https://github.com/trvalle/desafio-arquitetura-era-ia-2/blob/v1-baseline/app/assistant/knowledge.py#L87):
+
+```python
+    for doc_id, title, content, doc_hash in documents:
+        if indexed.get(doc_id) == doc_hash:
+            summary["unchanged"].append(doc_id)
+            continue
+        pieces = chunk(title, content)
+        vectors = llm.embed(pieces) if pieces else []
+        with db.connect() as conn:
+            conn.execute("DELETE FROM chunks WHERE tenant_id = %s AND doc_id = %s", (tenant_id, doc_id))
+```
+
 ## Decisão e prova
 
 ADR implementado: [decisão](../adr/0002-derived-state.md). Itens da suíte: `inc03-revocation`, `inc03-update`. Execute `python evals/run.py --only INC-03` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
