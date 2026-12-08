@@ -1,0 +1,42 @@
+name: Quality gate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test evaluators and policy
+        run: python -m unittest discover -s evals -p 'test_*.py' -v
+      - name: Start clean production
+        run: |
+          cp .env.example .env
+          docker compose up -d --build --wait
+      - name: Paired quality gate
+        run: python evals/gate.py --output evals/reports/ci-gate.json
+      - name: Production telemetry
+        run: python evals/observability.py --environment production --output evals/reports/ci-production.json
+      - name: Start clean development
+        run: |
+          docker compose down -v
+          APP_ENV=development docker compose up -d --build --wait
+      - name: Development telemetry
+        run: python evals/observability.py --environment development --output evals/reports/ci-development.json
+      - name: Service logs
+        if: always()
+        run: docker compose logs --no-color > compose.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evaluation-evidence
+          path: |
+            evals/reports/
+            compose.log
+      - name: Stop environment
+        if: always()
+        run: docker compose down -v

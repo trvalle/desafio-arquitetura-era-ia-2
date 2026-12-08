@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, Header, HTTPException
 
-from . import cache, db, hr, knowledge, llm, retrieval, telemetry
+from . import cache, config, db, hr, knowledge, llm, policy, retrieval, telemetry
 from .prompt import build_messages
 from .schemas import AskRequest, AskResponse, DocumentRequest
 
@@ -17,6 +17,7 @@ async def lifespan(_: FastAPI):
     db.init()
     knowledge.seed()
     yield
+    telemetry.shutdown()
 
 
 app = FastAPI(title="Vereda RH - assistente", lifespan=lifespan)
@@ -53,44 +54,61 @@ def ask(body: AskRequest,
     tenant_id = require_tenant(x_tenant_id)
     question = body.question
 
-    with telemetry.tracer.start_as_current_span("ask") as span:
+    with telemetry.stage("ask") as span:
         span.set_attribute("app.tenant_id", tenant_id)
-        span.set_attribute("app.employee_id", x_employee_id or "")
-        span.set_attribute("app.question", question)
-
-        cached = cache.get_exact(question)
-        if cached is not None:
-            span.set_attribute("app.origin", "exact_cache")
-            return {**cached, "origin": "exact_cache"}
-
-        embedding = llm.embed([question])[0]
-        semantic = cache.get_semantic(embedding)
-        if semantic is not None:
-            response, similarity = semantic
-            span.set_attribute("app.origin", "semantic_cache")
-            span.set_attribute("app.semantic_similarity", similarity)
-            return {**response, "origin": "semantic_cache"}
+        telemetry.capture(span, "app.question", question)
+        # Classification precedes both lookups: mutable employee state is never cached.
+        personal = hr.is_personal(question)
+        scope = cache.scope_for(tenant_id)
+        with telemetry.stage("cache.lookup") as cache_span:
+            cache_span.set_attribute("app.cache.eligible", not personal)
+            cached = cache.get_exact(scope, question) if not personal else None
+            if cached is not None:
+                span.set_attribute("app.origin", "exact_cache")
+                cache_span.set_attribute("app.cache.hit", True)
+                return {**cached, "origin": "exact_cache"}
+            with telemetry.stage("embedding"):
+                embedding = llm.embed([question])[0]
+            semantic = cache.get_semantic(scope, embedding) if not personal else None
+            if semantic is not None:
+                response, similarity = semantic
+                span.set_attribute("app.origin", "semantic_cache")
+                cache_span.set_attribute("app.cache.hit", True)
+                cache_span.set_attribute("app.semantic_similarity", similarity)
+                return {**response, "origin": "semantic_cache"}
+            cache_span.set_attribute("app.cache.hit", False)
 
         employee = None
-        if x_employee_id and hr.is_personal(question):
-            employee = hr.get_employee(tenant_id, x_employee_id)
-        chunks = retrieval.search(tenant_id, embedding)
+        if x_employee_id and personal:
+            with telemetry.stage("hr.fetch"):
+                employee = hr.get_employee(tenant_id, x_employee_id)
+        with telemetry.stage("retrieval.search") as search_span:
+            chunks = retrieval.search(tenant_id, embedding)
+            chunks = [c for c in chunks if policy.is_safe(c["title"] + "\n" + c["content"])]
+            search_span.set_attribute("app.retrieval.chunks", len(chunks))
         messages = build_messages(tenant_id, question, chunks, employee)
-        text, usage = llm.chat(messages)
+        with telemetry.stage("gen_ai.chat") as model_span:
+            model_span.set_attribute("gen_ai.request.model", config.CHAT_MODEL)
+            telemetry.capture(model_span, "gen_ai.input.messages", json.dumps(messages, ensure_ascii=False))
+            text, usage = llm.chat(messages)
+            model_span.set_attribute("gen_ai.usage.input_tokens", usage.get("prompt_tokens", 0))
+            model_span.set_attribute("gen_ai.usage.output_tokens", usage.get("completion_tokens", 0))
+            model_span.set_attribute("gen_ai.usage.cache_read.input_tokens",
+                                     usage.get("prompt_tokens_details", {}).get("cached_tokens", 0))
         answer, cited = parse_model_output(text)
-
+        safe_output = policy.is_safe(answer)
+        if not safe_output:
+            answer, cited = policy.SAFE_ANSWER, []
         titles = {c["doc_id"]: c["title"] for c in chunks}
         sources = [{"document_id": doc_id, "title": titles[doc_id]} for doc_id in dict.fromkeys(cited)
                    if doc_id in titles]
         response = {"answer": answer, "sources": sources}
-
-        cache.put_exact(question, response)
-        cache.put_semantic(question, embedding, response)
-
+        if not personal and safe_output:
+            cache.put_exact(scope, question, response)
+            cache.put_semantic(scope, question, embedding, response)
         span.set_attribute("app.origin", "model")
-        span.set_attribute("app.prompt", messages[1]["content"])
-        span.set_attribute("app.answer", answer)
-        span.set_attribute("app.total_tokens", usage.get("total_tokens", 0))
+        span.set_attribute("app.output.allowed", safe_output)
+        telemetry.capture(span, "app.answer", answer)
         return {**response, "origin": "model"}
 
 

@@ -1,5 +1,11 @@
 # Changelog do assistente
 
+## 2026-12-07
+- Caches por empresa/versões e bypass pessoal; invalidação de derivados.
+- Prefixo estável com timestamp atual; barreiras de conteúdo fora do modelo.
+- Spans por etapa, captura por ambiente e Collector com redação.
+
+
 ## 2026-08-12
 - O assistente passa a receber a data e a hora atuais no início das instruções do modelo. Pedido do produto: responder perguntas que dependem do dia, como prazos de solicitação de férias.
 
