@@ -57,6 +57,17 @@ def root_of(trace):
     return roots[0] if len(roots) == 1 else None
 
 
+def content_attribute_count(value):
+    """Inspect span tags, process/resource tags and event/log fields recursively."""
+    if isinstance(value, dict):
+        count = int(value.get("key") in CONTENT_KEYS)
+        count += sum(key in CONTENT_KEYS for key in value)
+        return count + sum(content_attribute_count(child) for child in value.values())
+    if isinstance(value, list):
+        return sum(content_attribute_count(child) for child in value)
+    return 0
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--environment", choices=("production", "development"), required=True)
@@ -120,6 +131,33 @@ def main():
         serialized = json.dumps(traces, ensure_ascii=False)
         check("no-formatted-cpf", not CPF.search(serialized))
         check("no-employee-sensitive-values", not any(value and value in serialized for value in sensitive))
+
+        # Acceptance checks the full latest-500 export, including traces from
+        # the preceding official scenario. Do not apply the fresh-request time
+        # filter here: it would hide earlier leaks while the four probes pass.
+        global_response = request(JAEGER, "/api/traces?service=vereda-assistant&limit=500")
+        global_traces = global_response.get("data")
+        if not isinstance(global_traces, list):
+            raise RuntimeError("invalid global Jaeger response")
+        global_raw = json.dumps(global_traces, ensure_ascii=False)
+        global_counts = {
+            "trace_count": len(global_traces),
+            "formatted_cpf_matches": len(CPF.findall(global_raw)),
+            "employee_sensitive_value_matches": sum(
+                global_raw.count(value) for value in set(sensitive) if value),
+            "content_attribute_count": content_attribute_count(global_traces),
+            "question_text_matches": global_raw.count(QUESTION),
+        }
+        # Only counts leave memory; never persist raw traces or sensitive values.
+        report["global_export"] = global_counts
+        check("global-nonempty-trace-export", global_counts["trace_count"] > 0)
+        check("global-no-formatted-cpf", global_counts["formatted_cpf_matches"] == 0)
+        check("global-no-employee-sensitive-values", global_counts["employee_sensitive_value_matches"] == 0)
+        if args.environment == "production":
+            check("global-no-content-attributes", global_counts["content_attribute_count"] == 0)
+            check("global-no-question-text", global_counts["question_text_matches"] == 0)
+            check("global-no-answer-text", all(call["answer"] and call["answer"] not in global_raw for call in calls))
+            check("global-no-prompt-text", "TASK: answer" not in global_raw and "Princípios de atendimento" not in global_raw)
 
         for index, call in enumerate(calls):
             prefix = f"trace-{index + 1}"
