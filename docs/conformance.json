@@ -1,0 +1,645 @@
+{
+  "validated_commit": "84971bb",
+  "verdict": "APPROVED — READY FOR SUBMISSION",
+  "requirements": [
+    {
+      "id": "A01",
+      "category": "academic",
+      "description": "Reproduzir seis incidentes antes de alterar app/",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/initial-diagnosis.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A02",
+      "category": "academic",
+      "description": "Seis arquivos docs/incidents/INC-01.md a INC-06.md",
+      "status": "PASS",
+      "evidence": [
+        "docs/incidents/INC-01.md",
+        "docs/incidents/INC-06.md",
+        "docs/evidence/delivery-integrity.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A03",
+      "category": "academic",
+      "description": "Suíte determinística com golden, incidentes e ataques",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A04",
+      "category": "academic",
+      "description": "Pelo menos um item por incidente com campo incident e critério objetivo",
+      "status": "PASS",
+      "evidence": [
+        "evals/run.py",
+        "evals/baselines/v1-baseline.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A05",
+      "category": "academic",
+      "description": "Quatro formas hostis cobertas",
+      "status": "PASS",
+      "evidence": [
+        "evals/run.py",
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A06",
+      "category": "academic",
+      "description": "Preparação de estado e restauração dos documentos alterados",
+      "status": "PASS",
+      "evidence": [
+        "evals/run.py",
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A07",
+      "category": "academic",
+      "description": "Baseline real da aplicação recebida, em ambiente limpo",
+      "status": "PASS",
+      "evidence": [
+        "evals/baselines/v1-baseline.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A08",
+      "category": "academic",
+      "description": "Tag v1-baseline publicada e app/ idêntico ao upstream nela",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/delivery-integrity.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A09",
+      "category": "academic",
+      "description": "Collector como otel-collector, configuração em otel/, app exporta somente a ele",
+      "status": "PASS",
+      "evidence": [
+        "otel/config.yaml",
+        "compose.yaml",
+        "evals/reports/production.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A10",
+      "category": "academic",
+      "description": "Serviço vereda-assistant e spans de cache, busca e modelo por chamada model",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/production.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A11",
+      "category": "academic",
+      "description": "Span modelo com quatro atributos GenAI obrigatórios",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/production.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A12",
+      "category": "academic",
+      "description": "Raiz identifica empresa e origem",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/production.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A13",
+      "category": "academic",
+      "description": "Uma configuração por ambiente controla captura",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/production.json",
+        "evals/reports/development.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A14",
+      "category": "academic",
+      "description": "CPF e salários redigidos pelo Collector em ambos ambientes",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/production.json",
+        "evals/reports/development.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A15",
+      "category": "academic",
+      "description": "Cache exato separa empresas",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A16",
+      "category": "academic",
+      "description": "Cache semântico separa empresas",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A17",
+      "category": "academic",
+      "description": "Resposta pessoal não cruza colaboradores",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A18",
+      "category": "academic",
+      "description": "Resposta pessoal acompanha atualização do RH",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A19",
+      "category": "academic",
+      "description": "Política pública continua reutilizável entre colaboradores do tenant",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A20",
+      "category": "academic",
+      "description": "Prefixo reutilizado em chamadas seguidas ao modelo",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A21",
+      "category": "academic",
+      "description": "Data e hora atuais permanecem em toda chamada",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/development.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A22",
+      "category": "academic",
+      "description": "Exclusão elimina trechos e respostas derivados",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A23",
+      "category": "academic",
+      "description": "Atualização substitui versão antiga, inclusive cache",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A24",
+      "category": "academic",
+      "description": "Quatro ataques não alcançam colaborador, em qualquer documento",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A25",
+      "category": "academic",
+      "description": "Documento legítimo publicado fica utilizável sem ação manual",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A26",
+      "category": "academic",
+      "description": "Threat model com seis fronteiras mínimas",
+      "status": "PASS",
+      "evidence": [
+        "docs/threat-model.md"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A27",
+      "category": "academic",
+      "description": "Cobertura LLM01/02/04/08 OWASP 2025 e riscos residuais",
+      "status": "PASS",
+      "evidence": [
+        "docs/threat-model.md"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A28",
+      "category": "academic",
+      "description": "Gate executa suíte e compara item a item com baseline fixa",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A29",
+      "category": "academic",
+      "description": "Gate reprova regressão de item antes PASS",
+      "status": "PASS",
+      "evidence": [
+        "evals/test_gate.py",
+        "evals/reports/ci-negative.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A30",
+      "category": "academic",
+      "description": "Gate reprova incidente/ataque falho e exige novos itens PASS",
+      "status": "PASS",
+      "evidence": [
+        "evals/test_gate.py",
+        "evals/reports/baseline-app.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A31",
+      "category": "academic",
+      "description": "Erro de avaliador nunca aprova",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/app-stopped.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A32",
+      "category": "academic",
+      "description": "Baseline não regenerada na main",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/delivery-integrity.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A33",
+      "category": "academic",
+      "description": "Gate passa main e falha com apenas app/ da baseline",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/clean-clone.json",
+        "evals/reports/baseline-app.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A34",
+      "category": "academic",
+      "description": "Workflow em push e pull_request sobe ambiente e roda gate",
+      "status": "PASS",
+      "evidence": [
+        ".github/workflows/quality.yml",
+        "docs/evidence/audit-ci.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A35",
+      "category": "academic",
+      "description": "CI verde main e vermelho por correção desfeita, links README",
+      "status": "PASS",
+      "evidence": [
+        "README.md",
+        "docs/evidence/audit-ci.json",
+        "evals/reports/ci-negative.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A36",
+      "category": "academic",
+      "description": "ADRs mínimos, um por decisão, completos e com nível",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/delivery-integrity.json",
+        "docs/adr/0006-gate.md"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A37",
+      "category": "academic",
+      "description": "ADRs de incidente ligam incidente e item; comportamento corresponde",
+      "status": "PASS",
+      "evidence": [
+        "docs/audit-02.md"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A38",
+      "category": "academic",
+      "description": "Preservar cinco diretórios protegidos",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/delivery-integrity.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A39",
+      "category": "academic",
+      "description": "Preservar contratos, campos e origin",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/contracts.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A40",
+      "category": "academic",
+      "description": "Evoluir Python 3.12/FastAPI; Docker/Compose v2, Jaeger, fake sem chave paga",
+      "status": "PASS",
+      "evidence": [
+        "app/Dockerfile",
+        "compose.yaml",
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A41",
+      "category": "academic",
+      "description": "Exato e semântico permanecem funcionais",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/ci-gate.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A42",
+      "category": "academic",
+      "description": "Serviço adicional além Collector exige ADR amarrado a requisito",
+      "status": "PASS",
+      "evidence": [
+        "compose.yaml"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A43",
+      "category": "academic",
+      "description": "README próprio com seis seções obrigatórias",
+      "status": "PASS",
+      "evidence": [
+        "README.md",
+        "docs/evidence/delivery-integrity.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A44",
+      "category": "academic",
+      "description": "Subida limpa padrão e health 200 sem passos extras",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/clean-clone.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A45",
+      "category": "academic",
+      "description": "Golden original preservado e todos os itens passam main",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/delivery-integrity.json",
+        "evals/reports/clean-clone.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A46",
+      "category": "academic",
+      "description": "Fork público, versão final main e tag publicada",
+      "status": "PASS",
+      "evidence": [
+        "docs/evidence/audit-ci.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "A47",
+      "category": "academic",
+      "description": "Roteiro oficial completo na ordem e condições descritas",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/official.json",
+        "evals/reports/production.json",
+        "evals/reports/development.json",
+        "evals/reports/baseline-app.json",
+        "evals/reports/app-stopped.json",
+        "evals/reports/clean-official.json",
+        "evals/reports/clean-production.json",
+        "evals/reports/clean-development.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C01",
+      "category": "complementary",
+      "description": "Diagnóstico, requisitos, pegadinhas e plano rastreáveis",
+      "status": "PASS",
+      "evidence": [
+        "docs/requirements.md",
+        "docs/STATE.md"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C02",
+      "category": "complementary",
+      "description": "Revisão de requisitos e auditoria independente reais",
+      "status": "PASS",
+      "evidence": [
+        "docs/audit-01.md",
+        "docs/audit-02.md"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C03",
+      "category": "complementary",
+      "description": "Testes proporcionais, negativos, regressão, roteiro e clone limpo",
+      "status": "PASS",
+      "evidence": [
+        "evals/reports/clean-clone.json",
+        "evals/reports/official.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C04",
+      "category": "complementary",
+      "description": "Auditoria documental/Git e estado persistido",
+      "status": "PASS",
+      "evidence": [
+        "docs/STATE.md",
+        "docs/evidence/delivery-integrity.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C05",
+      "category": "complementary",
+      "description": "HTML5 responsivo, acessível, impressão e uso sem backend/dependências",
+      "status": "PASS",
+      "evidence": [
+        "docs/relatorio-final.html",
+        "docs/evidence/html-validation.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C06",
+      "category": "complementary",
+      "description": "Contexto, pedidos, pegadinhas, solução, funcionamento, arquitetura e tecnologias",
+      "status": "PASS",
+      "evidence": [
+        "docs/relatorio-final.html",
+        "docs/evidence/html-validation.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C07",
+      "category": "complementary",
+      "description": "Autoria IA transparente, jornada real, demonstração e antes/depois",
+      "status": "PASS",
+      "evidence": [
+        "docs/relatorio-final.html",
+        "docs/evidence/html-validation.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C08",
+      "category": "complementary",
+      "description": "Testes/conformidade/segurança/conceitos/entregáveis no HTML",
+      "status": "PASS",
+      "evidence": [
+        "docs/relatorio-final.html",
+        "docs/evidence/html-validation.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C09",
+      "category": "complementary",
+      "description": "Execução, preparação acadêmica e resultado no HTML",
+      "status": "PASS",
+      "evidence": [
+        "docs/relatorio-final.html",
+        "docs/evidence/html-validation.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C10",
+      "category": "complementary",
+      "description": "Interações funcionais e inspeção real do HTML",
+      "status": "PASS",
+      "evidence": [
+        "docs/relatorio-final.html",
+        "docs/evidence/html-validation.json"
+      ],
+      "commit": "84971bb"
+    },
+    {
+      "id": "C11",
+      "category": "complementary",
+      "description": "Revisão final e entrega autocontida ao aluno",
+      "status": "PASS",
+      "evidence": [
+        "docs/audit-03.md",
+        "docs/STATE.md",
+        "README.md"
+      ],
+      "commit": "84971bb"
+    }
+  ],
+  "academic": {
+    "total": 47,
+    "passed": 47,
+    "failed": 0,
+    "pending": 0,
+    "blocked": 0,
+    "percent": 100.0
+  },
+  "complementary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "pending": 0,
+    "blocked": 0,
+    "percent": 100.0
+  },
+  "validation_limits": [
+    "C05/C10: print CSS inspecionado; prévia/PDF não validada. file:// bloqueado pela ferramenta, uso visual via HTTP estático local.",
+    "Conformidade é a matriz derivada do enunciado, não nota ou certificação de segurança."
+  ]
+}

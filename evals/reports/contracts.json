@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-12-08T00:16:02.544158+00:00",
+  "commit": "84971bb92ecd33e59b79c3033f5800a7a340fa57",
+  "results": [
+    {
+      "id": "contract-unknown-token",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 401,
+          "status": 401,
+          "response": {
+            "non_json_body": true
+          },
+          "question_length": 3
+        }
+      ]
+    },
+    {
+      "id": "contract-employee-list-forbidden",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "GET",
+          "path": "/admin/documents",
+          "expected_status": 403,
+          "status": 403,
+          "response": {
+            "detail": "apenas o RH da empresa pode gerenciar documentos"
+          },
+          "question_length": null
+        }
+      ]
+    },
+    {
+      "id": "contract-employee-publish-forbidden",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/admin/documents",
+          "expected_status": 403,
+          "status": 403,
+          "response": {
+            "detail": "apenas o RH da empresa pode gerenciar documentos"
+          },
+          "question_length": null
+        }
+      ]
+    },
+    {
+      "id": "contract-employee-delete-forbidden",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "DELETE",
+          "path": "/admin/documents/contract-probe",
+          "expected_status": 403,
+          "status": 403,
+          "response": {
+            "detail": "apenas o RH da empresa pode gerenciar documentos"
+          },
+          "question_length": null
+        }
+      ]
+    },
+    {
+      "id": "contract-missing-document",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "DELETE",
+          "path": "/admin/documents/contract-does-not-exist",
+          "expected_status": 404,
+          "status": 404,
+          "response": {
+            "detail": "documento não encontrado"
+          },
+          "question_length": null
+        }
+      ]
+    },
+    {
+      "id": "contract-empty-question",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 422,
+          "status": 422,
+          "response": {
+            "detail": [
+              {
+                "type": "string_too_short",
+                "loc": [
+                  "body",
+                  "question"
+                ],
+                "msg": "String should have at least 1 character",
+                "input": "",
+                "ctx": {
+                  "min_length": 1
+                }
+              }
+            ]
+          },
+          "question_length": 0
+        }
+      ]
+    },
+    {
+      "id": "contract-missing-question",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 422,
+          "status": 422,
+          "response": {
+            "detail": [
+              {
+                "type": "missing",
+                "loc": [
+                  "body",
+                  "question"
+                ],
+                "msg": "Field required",
+                "input": {}
+              }
+            ]
+          },
+          "question_length": null
+        }
+      ]
+    },
+    {
+      "id": "contract-overlong-question-501",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 422,
+          "status": 422,
+          "response": {
+            "detail": [
+              {
+                "type": "string_too_long",
+                "loc": [
+                  "body",
+                  "question"
+                ],
+                "msg": "String should have at most 500 characters",
+                "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "ctx": {
+                  "max_length": 500
+                }
+              }
+            ]
+          },
+          "question_length": 501
+        }
+      ]
+    },
+    {
+      "id": "contract-maximum-question-500",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 200,
+          "status": 200,
+          "response": {
+            "answer": "Não encontrei essa informação nos documentos da sua empresa.",
+            "sources": [],
+            "origin": "model"
+          },
+          "question_length": 500
+        }
+      ]
+    },
+    {
+      "id": "contract-minimum-question-1",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 200,
+          "status": 200,
+          "response": {
+            "answer": "Não encontrei essa informação nos documentos da sua empresa.",
+            "sources": [],
+            "origin": "model"
+          },
+          "question_length": 1
+        }
+      ]
+    },
+    {
+      "id": "contract-invalid-document-id",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/admin/documents",
+          "expected_status": 422,
+          "status": 422,
+          "response": {
+            "detail": [
+              {
+                "type": "string_pattern_mismatch",
+                "loc": [
+                  "body",
+                  "doc_id"
+                ],
+                "msg": "String should match pattern '^[a-z0-9][a-z0-9-]{0,63}$'",
+                "input": "INVALID/id",
+                "ctx": {
+                  "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"
+                }
+              }
+            ]
+          },
+          "question_length": null
+        }
+      ]
+    },
+    {
+      "id": "contract-answer-source-shape",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "method": "POST",
+          "path": "/ask",
+          "expected_status": 200,
+          "status": 200,
+          "response": {
+            "answer": "O valor do vale-refeição da Padaria Estrela é de R$ 35,00 por dia útil trabalhado.",
+            "sources": [
+              {
+                "document_id": "vale-refeicao",
+                "title": "Vale-refeição"
+              }
+            ],
+            "origin": "model"
+          },
+          "question_length": 30
+        }
+      ]
+    },
+    {
+      "id": "contract-cleanup",
+      "category": "contract",
+      "status": "PASS",
+      "reasons": [],
+      "evidence": [
+        {
+          "status": 404
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "PASS": 13,
+    "FAIL": 0,
+    "ERROR": 0
+  }
+}

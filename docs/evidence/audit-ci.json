@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-12-08T00:18:04.242960+00:00",
+  "runs": [
+    {
+      "id": 47951481003,
+      "head_sha": "84971bb92ecd33e59b79c3033f5800a7a340fa57",
+      "head_branch": "main",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "html_url": "https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951481003"
+    },
+    {
+      "id": 47951545126,
+      "head_sha": "97b2ee5b107f32ba255c7b7dae6d416ee4e61006",
+      "head_branch": "proof/regression-prefix",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951545126"
+    },
+    {
+      "id": 47951750142,
+      "head_sha": "97b2ee5b107f32ba255c7b7dae6d416ee4e61006",
+      "head_branch": "proof/regression-prefix",
+      "event": "pull_request",
+      "status": "completed",
+      "conclusion": "failure",
+      "html_url": "https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951750142",
+      "checked_by": "coordenador, API GitHub explícita após auditoria02"
+    }
+  ],
+  "negative_log_excerpt": [
+    "evaluate\tPaired quality gate\t2026-12-08T00:13:04.2674085Z FAIL  inc04-prefix-cache: second answer cached_tokens < 1024",
+    "evaluate\tPaired quality gate\t2026-12-08T00:13:15.2103724Z FAIL inc04-prefix-cache baseline: FAIL agora: FAIL motivo: second answer cached_tokens < 1024",
+    "evaluate\tPaired quality gate\t2026-12-08T00:13:15.2109806Z gate: REPROVADO",
+    "evaluate\tPaired quality gate\t2026-12-08T00:13:15.2217447Z ##[error]Process completed with exit code 1."
+  ]
+}

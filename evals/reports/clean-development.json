@@ -1,0 +1,431 @@
+{
+  "environment": "development",
+  "started_at": "2026-12-08T00:21:13.701724+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "request-1-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-1-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-2-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-2-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-3-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-3-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-4-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-4-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "four-distinct-new-traces",
+      "status": "PASS"
+    },
+    {
+      "id": "nonempty-trace-export",
+      "status": "PASS"
+    },
+    {
+      "id": "no-formatted-cpf",
+      "status": "PASS"
+    },
+    {
+      "id": "no-employee-sensitive-values",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-current-brt-datetime",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-current-brt-datetime",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-current-brt-datetime",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-messages-captured",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-both-roles",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-useful-user-content",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-redaction-markers",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-current-brt-datetime",
+      "status": "PASS"
+    }
+  ],
+  "traces": [
+    {
+      "trace_id": "8610e9bf02cf477726699aad5b897ab1",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "89b544f4791a634ef618d45eb3bae189",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "3899170326ec9fd50c4808631399bd96",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "cdbffda9909532432859f631406b2580",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    }
+  ],
+  "commit": "84971bb92ecd33e59b79c3033f5800a7a340fa57",
+  "finished_at": "2026-12-08T00:21:18.599724+00:00",
+  "counts": {
+    "PASS": 92,
+    "FAIL": 0
+  }
+}

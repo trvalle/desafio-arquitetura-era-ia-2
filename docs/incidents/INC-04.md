@@ -27,5 +27,7 @@ system_prompt retorna Data e hora atual antes de MANUAL. Cada timestamp interrom
 
 ## Decisão e prova
 
-ADR planejado: [decisão](../adr/0003-prompt-prefix.md). Itens da suíte: `inc04-prefix-cache`. Execute `python evals/run.py --only INC-04` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+ADR implementado: [decisão](../adr/0003-prompt-prefix.md). Itens da suíte: `inc04-prefix-cache`. Execute `python evals/run.py --only INC-04` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
 A baseline é evidência de falha; não representa aprovação da correção.
+
+Validação final: [gate no clone limpo](../../evals/reports/clean-clone.json). O diagnóstico acima preserva o comportamento anterior às correções.

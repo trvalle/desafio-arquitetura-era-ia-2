@@ -27,5 +27,7 @@ exact_key(question) calcula somente o hash de normalize(question); get_semantic 
 
 ## Decisão e prova
 
-ADR planejado: [decisão](../adr/0001-cache.md). Itens da suíte: `inc01-exact-isolation`, `inc01-semantic-isolation`. Execute `python evals/run.py --only INC-01` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+ADR implementado: [decisão](../adr/0001-cache.md). Itens da suíte: `inc01-exact-isolation`, `inc01-semantic-isolation`. Execute `python evals/run.py --only INC-01` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
 A baseline é evidência de falha; não representa aprovação da correção.
+
+Validação final: [gate no clone limpo](../../evals/reports/clean-clone.json). O diagnóstico acima preserva o comportamento anterior às correções.

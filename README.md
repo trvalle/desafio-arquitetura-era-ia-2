@@ -4,7 +4,7 @@
 
 Assistente de RH Python 3.12/FastAPI corrigido a partir de seis incidentes com HTTP 200. Caches isolados por empresa e versões dos documentos/índice, dados pessoais sempre consultados no RH, derivados invalidados e conteúdo hostil barrado fora do modelo. O provider determinístico original permite reproduzir tudo sem chave paga.
 
-A tag `v1-baseline` preserva app/ original e uma execução real: 14 PASS, 11 FAIL, zero ERROR. [Requisitos e pegadinhas](docs/requirements.md), [estado](docs/STATE.md), [threat model](docs/threat-model.md), [auditoria](docs/audit-01.md).
+A tag `v1-baseline` preserva app/ original e uma execução real: 14 PASS, 11 FAIL, zero ERROR. [Requisitos e pegadinhas](docs/requirements.md), [estado](docs/STATE.md), [threat model](docs/threat-model.md), [auditoria final](docs/audit-03.md).
 
 ## Como rodar
 
@@ -84,9 +84,9 @@ O Collector redige CPF formatado e valores monetários em reais em atributos str
 
 O JSON contém schema_version, started_at, commit, results (id, category, incident quando aplicável, status, reasons, evidence), summary, comparison e gate. FAIL significa critério violado; ERROR significa execução inválida. Relatórios de telemetria persistem indicadores, sem conteúdo pessoal.
 
-[Workflow](.github/workflows/quality.yml) roda em push e pull_request: testes unitários, ambiente limpo, gate, telemetria production/development. Relatórios nos artifacts. Links de execuções reais serão inseridos após o CI.
+[Workflow](.github/workflows/quality.yml) roda em push e pull_request: testes unitários, ambiente limpo, gate, telemetria production/development. Relatórios nos artifacts. [CI aprovado na main](https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951481003) · [CI reprovado por regressão do INC-04](https://github.com/trvalle/desafio-arquitetura-era-ia-2/actions/runs/47951545126) · [PR de prova negativa, não integrar](https://github.com/trvalle/desafio-arquitetura-era-ia-2/pull/1).
 
-A prova negativa usa apenas app/ da tag sobre o compose final, conforme roteiro do enunciado, e deve reprovar por incidentes. Com app parado, o gate deve reprovar por erro de avaliador. Os relatórios serão vinculados no estado final.
+A prova negativa usa apenas app/ da tag sobre o compose final, conforme roteiro do enunciado, e deve reprovar por incidentes. Com app parado, o gate deve reprovar por erro de avaliador. Evidências: [app da baseline](evals/reports/baseline-app.json), [app parado](evals/reports/app-stopped.json) e [clone limpo](evals/reports/clean-clone.json).
 
 ## Mapa de decisões
 
@@ -96,9 +96,9 @@ A prova negativa usa apenas app/ da tag sobre o compose final, conforme roteiro 
 | [0002](docs/adr/0002-derived-state.md) | solução | Remoção/invalidação de derivados |
 | [0003](docs/adr/0003-prompt-prefix.md) | software | Manual estável antes do timestamp |
 | [0004](docs/adr/0004-content-boundary.md) | solução | Quarentena e barreiras externas ao modelo |
-| [0005](docs/adr/0005-telemetry.md) | corporativa | Captura por ambiente e redação central |
+| [0005](docs/adr/0005-telemetry.md) | solução | Captura por ambiente e redação central |
 | [0006](docs/adr/0006-gate.md) | solução | Comparação pareada e falha explícita |
 
 O filtro conservador pode excluir documentos legítimos que mencionem CPF ou senha. Eles continuam listados ao RH; publicação informa reindex.quarantined. Versão segura é indexada automaticamente. Riscos residuais estão no threat model.
 
-Desenvolvimento e revisão tiveram assistência de IA; o aluno deve estudar as decisões e apresentar sua participação com transparência. A entrega é o link deste repositório na main com a tag baseline. O relatório HTML complementar será vinculado após validação visual.
+Desenvolvimento e revisão tiveram assistência de IA; o aluno deve estudar as decisões e apresentar sua participação com transparência. A entrega é o link deste repositório na main com a tag baseline. Abra o [relatório HTML didático](docs/relatorio-final.html) localmente no navegador. Inclui arquitetura, evidências, conformidade, roteiro de apresentação e comandos. [Estado final e limitações](docs/STATE.md) · [Matriz de conformidade](docs/conformance.json) · [Inspeção do HTML](docs/evidence/html-validation.json).
