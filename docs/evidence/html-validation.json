@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "method": "Chrome real via CUA; servidor HTTP estático local, sem backend de aplicação",
+  "checks": {
+    "desktop_visual": "PASS",
+    "mobile_390x844_no_page_overflow": "PASS: innerWidth=390, scrollWidth=375",
+    "theme_and_reading_mode": "PASS: body tech dark",
+    "search_A31": "PASS: 1 de 58 requisitos visíveis",
+    "status_filter": "PASS: 8 de 58 NOT RUN na versão preliminar",
+    "copy_commands": "PASS: clipboard inicia git clone",
+    "section_navigation": "PASS: hash arquitetura",
+    "console_errors": "PASS: nenhum observado",
+    "external_essential_assets": "PASS: nenhum script src, stylesheet externo ou imagem externa",
+    "print_styles": "PASS: @media print e beforeprint/afterprint presentes"
+  },
+  "limitations": [
+    "A chamada do botão de impressão excedeu o tempo da automação; prévia e PDF não foram validados visualmente. Nenhuma impressão física foi solicitada.",
+    "A ferramenta recusou file://; inspeção visual ocorreu via HTTP local. Autossuficiência offline conferida estaticamente, sem alegar abertura direta executada.",
+    "Inspeção responsiva não é certificação WCAG nem teste de leitor de tela."
+  ],
+  "final_review": {
+    "academic_display": "47 PASS, 100.0%",
+    "complementary_display": "11/11",
+    "console_errors": [],
+    "desktop_screenshot": "Inspecionada após regeneração final"
+  }
+}

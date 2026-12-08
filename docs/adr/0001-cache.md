@@ -20,7 +20,7 @@ Nível: solução
 
 Classificar a pergunta pessoal antes de qualquer leitura de cache. Perguntas pessoais consultam o hr-fake na chamada e não leem nem gravam os caches de respostas. A detecção por palavras-chave existente permanece dentro do escopo do desafio.
 
-Para políticas, o escopo de ambos os caches inclui tenant, fingerprint determinístico dos documentos ordenados, modelos de chat/embedding, dimensões de embedding, top-k do retrieval e versões das políticas de resposta/segurança. O cache exato acrescenta a pergunta normalizada; o semântico restringe a consulta pelo mesmo escopo antes da busca por similaridade. O threshold continua 0,92. Não incluir employee no escopo reutilizável: colaboradores da mesma empresa devem compartilhar políticas.
+Para políticas, o escopo de ambos os caches inclui tenant, fingerprint determinístico dos documentos e chunks ordenados, obtidos em um único snapshot SQL, modelos de chat/embedding, dimensões de embedding, top-k do retrieval e versões das políticas de resposta/segurança. O cache exato acrescenta a pergunta normalizada; o semântico restringe a consulta pelo mesmo escopo antes da busca por similaridade. O threshold continua 0,92. Não incluir employee no escopo reutilizável: colaboradores da mesma empresa devem compartilhar políticas.
 
 ## Consequências
 

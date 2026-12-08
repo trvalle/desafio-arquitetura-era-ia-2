@@ -128,3 +128,7 @@ Todos os riscos abaixo são preventivos identificados no enunciado; não são al
 8. HTML didático com dados reais; inspeção visual/funcional; estado final e instruções de submissão.
 
 Cada prova final deve registrar comando, ambiente, versão/commit, resultado e artefato. A baseline preserva falhas originais; relatórios posteriores não a sobrescrevem. O relatório final pode referenciar esta matriz por ID e registrar evidência/status em tabela própria, desde que mantenha ligação explícita para todas as linhas e os totais consistentes.
+
+## Fechamento da execução
+
+A tabela acima preserva a extração inicial dos requisitos. O status final por ID, com evidência e commit funcional, está em [conformance.json](conformance.json); o [relatório HTML](relatorio-final.html) apresenta essa matriz. Não interpretar os NOT RUN históricos como estado final.

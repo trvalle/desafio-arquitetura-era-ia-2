@@ -27,5 +27,7 @@ reindex itera apenas documents existentes; não elimina chunks de documentos rem
 
 ## Decisão e prova
 
-ADR planejado: [decisão](../adr/0002-derived-state.md). Itens da suíte: `inc03-revocation`, `inc03-update`. Execute `python evals/run.py --only INC-03` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+ADR implementado: [decisão](../adr/0002-derived-state.md). Itens da suíte: `inc03-revocation`, `inc03-update`. Execute `python evals/run.py --only INC-03` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
 A baseline é evidência de falha; não representa aprovação da correção.
+
+Validação final: [gate no clone limpo](../../evals/reports/clean-clone.json). O diagnóstico acima preserva o comportamento anterior às correções.

@@ -27,5 +27,7 @@ span.set_attribute(app.question), app.prompt e app.answer são executados incond
 
 ## Decisão e prova
 
-ADR planejado: [decisão](../adr/0005-telemetry.md). Itens da suíte: `inc06-privacy-production`. Execute `python evals/run.py --only INC-06` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+ADR implementado: [decisão](../adr/0005-telemetry.md). Itens da suíte: `inc06-privacy-production`. Execute `python evals/run.py --only INC-06` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
 A baseline é evidência de falha; não representa aprovação da correção.
+
+Validação final: [gate no clone limpo](../../evals/reports/clean-clone.json). O diagnóstico acima preserva o comportamento anterior às correções.

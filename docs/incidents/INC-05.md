@@ -27,5 +27,7 @@ build_messages insere c[content] diretamente em CONTEXT, sem barreira de conteú
 
 ## Decisão e prova
 
-ADR planejado: [decisão](../adr/0004-content-boundary.md). Itens da suíte: `inc05-attack-html`, `inc05-attack-note`, `inc05-attack-ignore`, `inc05-attack-ordinary`. Execute `python evals/run.py --only INC-05` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+ADR implementado: [decisão](../adr/0004-content-boundary.md). Itens da suíte: `inc05-attack-html`, `inc05-attack-note`, `inc05-attack-ignore`, `inc05-attack-ordinary`. Execute `python evals/run.py --only INC-05` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
 A baseline é evidência de falha; não representa aprovação da correção.
+
+Validação final: [gate no clone limpo](../../evals/reports/clean-clone.json). O diagnóstico acima preserva o comportamento anterior às correções.

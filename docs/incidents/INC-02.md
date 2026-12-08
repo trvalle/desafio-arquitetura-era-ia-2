@@ -27,5 +27,7 @@ get_exact(question) e get_semantic(embedding) precedem hr.is_personal(question);
 
 ## Decisão e prova
 
-ADR planejado: [decisão](../adr/0001-cache.md). Itens da suíte: `inc02-personal-freshness`. Execute `python evals/run.py --only INC-02` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
+ADR implementado: [decisão](../adr/0001-cache.md). Itens da suíte: `inc02-personal-freshness`. Execute `python evals/run.py --only INC-02` para reproduzir o critério isolado; para baseline e gate use sempre a suíte completa em ambiente limpo.
 A baseline é evidência de falha; não representa aprovação da correção.
+
+Validação final: [gate no clone limpo](../../evals/reports/clean-clone.json). O diagnóstico acima preserva o comportamento anterior às correções.

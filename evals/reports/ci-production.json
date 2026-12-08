@@ -1,0 +1,415 @@
+{
+  "environment": "production",
+  "started_at": "2026-12-08T00:12:44.982991+00:00",
+  "status": "PASS",
+  "checks": [
+    {
+      "id": "request-1-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-1-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-2-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-2-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-3-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-3-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "request-4-model",
+      "status": "PASS"
+    },
+    {
+      "id": "request-4-balance",
+      "status": "PASS"
+    },
+    {
+      "id": "four-distinct-new-traces",
+      "status": "PASS"
+    },
+    {
+      "id": "nonempty-trace-export",
+      "status": "PASS"
+    },
+    {
+      "id": "no-formatted-cpf",
+      "status": "PASS"
+    },
+    {
+      "id": "no-employee-sensitive-values",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-no-content-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-no-question-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-no-answer-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-1-no-prompt-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-no-content-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-no-question-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-no-answer-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-2-no-prompt-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-no-content-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-no-question-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-no-answer-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-3-no-prompt-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-root-origin",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-root-tenant",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-service",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-environment",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-cache.lookup",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-cache.lookup-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-retrieval.search",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-retrieval.search-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.chat",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.chat-parent",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-genai-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-genai-model",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.output_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-gen_ai.usage.cache_read.input_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-no-content-attributes",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-no-question-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-no-answer-text",
+      "status": "PASS"
+    },
+    {
+      "id": "trace-4-no-prompt-text",
+      "status": "PASS"
+    }
+  ],
+  "traces": [
+    {
+      "trace_id": "48a59d15d0ad52248d022d03ce25e529",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "38b9249f62643ad73ff2ac3b5a9c0c3e",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "9931e69fe8ea06a2d69279fce4b31b34",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    },
+    {
+      "trace_id": "49e3815f26c14ddb3a5179e027370112",
+      "span_count": 6,
+      "stage_names": [
+        "ask",
+        "cache.lookup",
+        "embedding",
+        "gen_ai.chat",
+        "hr.fetch",
+        "retrieval.search"
+      ]
+    }
+  ],
+  "commit": "84971bb92ecd33e59b79c3033f5800a7a340fa57",
+  "finished_at": "2026-12-08T00:12:50.207858+00:00",
+  "counts": {
+    "PASS": 88,
+    "FAIL": 0
+  }
+}
